@@ -1,18 +1,21 @@
-// Smooth scrolling
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function (e) {
-    e.preventDefault();
-    document.querySelector(this.getAttribute('href'))
-      .scrollIntoView({ behavior: 'smooth' });
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+  anchor.addEventListener("click", (event) => {
+    const target = document.querySelector(anchor.getAttribute("href"));
+
+    if (!target) {
+      return;
+    }
+
+    event.preventDefault();
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 });
 
-
-function sendEmail() {
-  const msg = document.getElementById("message").value;
+document.getElementById("send-message").addEventListener("click", () => {
+  const message = document.getElementById("message").value.trim();
   const email = "avanyagupta8@gmail.com";
+  const subject = encodeURIComponent("Portfolio Contact");
+  const body = encodeURIComponent(message || "Hi Avanya, I found your portfolio and would like to connect.");
 
-  const url = `mailto:${email}?subject=Portfolio Contact&body=${encodeURIComponent(msg)}`;
-  window.location.href = url;
-}
-
+  window.location.href = `mailto:${email}?subject=${subject}&body=${body}`;
+});
