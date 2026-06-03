@@ -302,6 +302,11 @@ textarea {
   margin-top: 12px;
 }
 
+.work-list {
+  display: grid;
+  gap: 18px;
+}
+
 .work-card {
   display: grid;
   grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
