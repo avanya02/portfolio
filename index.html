@@ -3,234 +3,190 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio</title>
+  <meta name="description" content="Portfolio of Avanya Gupta, a data and software developer focused on APIs, SQL, machine learning, and intelligent web tools." />
+  <title>Avanya Gupta | Data & Software Portfolio</title>
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#home" class="brand" aria-label="Avanya Gupta home">AG</a>
+      <div class="nav-links">
+        <a href="#skills">Skills</a>
+        <a href="#work">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
 
- <DIV class="scroll-wrapper">
-  <!-- HERO -->
-  <section class="hero-advanced">
-  <div class="container hero-flex">
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Data-driven software developer</p>
+          <h1>Avanya Gupta</h1>
+          <p class="hero-lead">
+            I build practical data products, API-backed tools, and ML workflows that turn messy information into useful decisions.
+          </p>
+          <p class="hero-desc">
+            Skilled in Python, SQL, Flask, data preprocessing, machine learning, and OOP, with hands-on experience building conversational AI systems, REST APIs, and query-optimized data workflows.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">View Projects</a>
+            <a href="Avanya gupta.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View CV</a>
+          </div>
+        </div>
 
-    <!-- LEFT CONTENT -->
-    <div class="hero-left">
-      <span class="hero-intro">Hi there, I am</span>
-      <h1 class="hero-name">Avanya Gupta</h1>
-      <h3 class="hero-role">Crafting <span class="highlight">Data-Driven</span> solutions
-</h3>
+        <div class="hero-portrait" aria-label="Portrait of Avanya Gupta">
+          <img src="ph2 (1).jpg" alt="Avanya Gupta" />
+          <div class="hero-badge">
+            <span>Open to</span>
+            <strong>Data & Backend Roles</strong>
+          </div>
+        </div>
+      </div>
+    </section>
 
-      <p class="hero-desc">
-        Proficient in data structures, algorithms, and OOP, with practical experience in API development and software solutions. Expertise in SQL for data querying, cleaning, transformation, database design, and query optimization. Skilled in data preprocessing techniques, including handling missing values, feature scaling, and categorical encoding.
-      </p>
+    <section id="skills" class="section section-tint">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Core toolkit</p>
+          <h2>Tech Stack</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Programming</h3>
+            <p>Python, C++, data structures, algorithms, OOP</p>
+          </article>
+          <article class="skill-card">
+            <h3>Machine Learning</h3>
+            <p>Pandas, NumPy, Scikit-learn, feature engineering, model evaluation</p>
+          </article>
+          <article class="skill-card">
+            <h3>Backend</h3>
+            <p>Flask, RESTful APIs, application logic, service integration</p>
+          </article>
+          <article class="skill-card">
+            <h3>Web</h3>
+            <p>HTML, CSS, JavaScript, Streamlit, responsive UI development</p>
+          </article>
+          <article class="skill-card">
+            <h3>Databases</h3>
+            <p>MySQL, SQL Server, database design, query optimization</p>
+          </article>
+          <article class="skill-card">
+            <h3>Data Workflows</h3>
+            <p>Cleaning, transformation, missing-value handling, scaling, encoding</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <div class="hero-actions">
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Industry experience</p>
+          <h2>Recent Work</h2>
+        </div>
+        <article class="work-card">
+          <div class="work-meta">
+            <h3>Software Development Intern</h3>
+            <p>Globus Infocom Ltd, Noida | Dec 2024 - May 2025</p>
+          </div>
+          <p>
+            Developed a conversational AI system using open-source models to generate topic-driven content, questions, and answers. Designed optimized SQL queries for conversation logs and user data, and implemented RESTful APIs for smooth front-end and back-end communication.
+          </p>
+        </article>
+      </div>
+    </section>
 
-  <div class="btn-box">
-    <a href="Avanya gupta.pdf" 
-    target="_blank" 
-    rel="noopener noreferrer" 
-    class="cv">View CV</a>
-  </div>
-</div>
-    </div>
+    <section id="projects" class="section section-tint">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Selected builds</p>
+          <h2>Project Highlights</h2>
+        </div>
 
-    <!-- RIGHT CONTENT -->
-    <div class="hero-right">
+        <div class="projects-grid">
+          <a href="https://github.com/avanya02/Natural-Language-Search-Interface" target="_blank" rel="noopener noreferrer" class="project-card">
+            <img src="image.png" alt="Natural language SQL project preview" />
+            <div class="project-content">
+              <h3>Natural Language to SQL Engine</h3>
+              <p>Converted natural-language queries into SQL through an interactive Streamlit interface.</p>
+              <span>Python | SQL | Streamlit</span>
+            </div>
+          </a>
 
-  <!-- BACKGROUND IMAGE BOX -->
-  <div class="img-box">
-    <img src="ph2 (1).jpg" alt="Background design" />
-  </div>
+          <a href="https://huggingface.co/spaces/avanya002/book-chatbot" target="_blank" rel="noopener noreferrer" class="project-card">
+            <img src="rag.PNG" alt="RAG chatbot project preview" />
+            <div class="project-content">
+              <h3>RAG Chatbot</h3>
+              <p>Built a context-aware book Q&A chatbot using FAISS, SentenceTransformers, and FLAN-T5.</p>
+              <span>Python | FAISS | NLP</span>
+            </div>
+          </a>
 
- 
-  
+          <a href="https://github.com/avanya02/quote-generator" target="_blank" rel="noopener noreferrer" class="project-card">
+            <img src="quote.webp" alt="Quote generator project preview" />
+            <div class="project-content">
+              <h3>Quote Maker</h3>
+              <p>Fetches a new quote with every click and lets users share it directly to Twitter.</p>
+              <span>HTML | CSS | JavaScript</span>
+            </div>
+          </a>
 
-</div>
-  </div>
-</section>
+          <a href="https://github.com/avanya02/TTS-API" target="_blank" rel="noopener noreferrer" class="project-card">
+            <img src="tts.webp" alt="Text narration tool project preview" />
+            <div class="project-content">
+              <h3>Text Narration Tool</h3>
+              <p>Transforms text input into audible speech with a lightweight web interface and API flow.</p>
+              <span>JavaScript | Python | API</span>
+            </div>
+          </a>
 
+          <a href="https://github.com/avanya02/Diabetes-Prediction-Model-using-SVM" target="_blank" rel="noopener noreferrer" class="project-card">
+            <img src="db.png" alt="Diabetes prediction project preview" />
+            <div class="project-content">
+              <h3>Diabetes Prediction Model</h3>
+              <p>Predicted diabetes likelihood with an SVM model and notebook-based analysis workflow.</p>
+              <span>Jupyter | ML | SVM</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
 
+    <section id="contact" class="section contact-section">
+      <div class="container contact">
+        <div class="section-heading">
+          <p class="eyebrow">Let's connect</p>
+          <h2>Start a Conversation</h2>
+        </div>
+        <p class="contact-text">
+          Open to collaborations, project discussions, internships, and data-focused software opportunities.
+        </p>
+        <div class="contact-buttons">
+          <a href="mailto:avanyagupta8@gmail.com" class="btn primary">Email</a>
+          <a href="https://www.linkedin.com/in/avanya-gupta/" target="_blank" rel="noopener noreferrer" class="btn secondary">LinkedIn</a>
+        </div>
+        <label class="sr-only" for="message">Message</label>
+        <textarea class="contact-input" id="message" placeholder="Write your message here..."></textarea>
+        <button class="btn primary" id="send-message" type="button">Send Message</button>
+      </div>
+    </section>
+  </main>
 
-  <!-- SKILLS -->
-  <section id="skills" class="section light">
+  <footer class="site-footer">
     <div class="container">
-      <h2>Tech Stack</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <h4>Programming Languages</h4>
-          <p>Python, C++</p>
-        </div>
-        <div class="skill-card">
-          <h4>Machine Learning & Data</h4>
-          <p>Pandas, NumPy, Scikit-learn, Feature Engineering, Model Evaluation</p>
-        </div>
-        <div class="skill-card">
-          <h4>Backend</h4>
-          <p>Flask, RESTful APIs</p>
-        </div>
-        <div class="skill-card">
-          <h4>Web</h4>
-          <p> HTML, CSS, JavaScript, Streamlit</p>
-        </div>
-        <div class="skill-card">
-          <h4>Databases</h4>
-          <p> MySQL, SQL Server, Query Optimization</p>
-        </div>
-        <div class="skill-card">
-          <h4>Other</h4>
-          <p> Supervised/Unsupervised Learning, Data Preprocessing, OOP, Data Structures & Algorithms</p>
-        </div>
-      </div>
+      <p>Designed and built by Avanya Gupta.</p>
     </div>
-  
-<!-- WORK EXPERIENCE -->
-  <div id="work" class="work-ex">
-    <div class="container">
-      <h2>Industry Experience</h2>
-      <div class="work-grid">
-        <div class="work-card">
-          <h4>
-  Software Development Intern
-  <span class="dot">•</span>
-  <span id="work-title"><i>Globus Infocom Ltd, Noida (Dec'24 - May'25)</i></span>
-</h4>
-          <p>Developed a conversational AI system using open-source models to generate topic-driven content, questions, and answers. Designed and optimized SQL queries for efficient storage and retrieval of conversation logs and user data. Implemented RESTful APIs to enable seamless communication between the front end and back end.</p>
-          
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-
-  <!-- PROJECTS -->
-<div id="projects" class="section">
-  <div class="container">
-    <h2>Project Highlights</h2>
-
-    <div class="projects-grid">
-
-
-<a href="https://github.com/avanya02/Natural-Language-Search-Interface"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="project-link">
-      <div class="project-card">
-        <img src="image.png" alt="Project 1" class="project-img">
-        <div class="project-content">
-          <h4>Natural Language to SQL Engine</h4>
-          <p>Converted natural language queries into SQL using an interactive Streamlit UI.</p>
-          <span class="tech">Python •  SQL • Streamlit</span>
-  
-        </div>
-      </div>
-</a>
-
-<a href="https://huggingface.co/spaces/avanya002/book-chatbot"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="project-link">
-      <div class="project-card">
-        <img src="rag.PNG" alt="Project 2" class="project-img">
-        <div class="project-content">
-          <h4>RAG Chatbot</h4>
-          <p>a RAG-based AI chatbot using FAISS, SentenceTransformers, and FLAN-T5 for context-aware book Q&A </p>
-          <span class="tech">Python • SentenceTransformers • FAISS </span>
-        </div>
-      </div></a>
-      
-<a href="https://github.com/avanya02/quote-generator"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="project-link">
-      <div class="project-card">
-        <img src="quote.webp" alt="Project 2" class="project-img">
-        <div class="project-content">
-          <h4>Quote Maker</h4>
-          <p>Fetches a new quote with every click. Allows users to share the quote to Twitter.</p>
-          <span class="tech">HTML • CSS • JavaScript</span>
-        </div>
-      </div></a>
-
-      <a href="https://github.com/avanya02/TTS-API"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="project-link">
-
-      <div class="project-card">
-        <img src="tts.webp" alt="Project 3" class="project-img">
-        <div class="project-content">
-          <h4>Text Narration Tool</h4>
-          <p>A system that transforms text input into audible speech output – effortless and realistic.</p>
-          <span class="tech">HTML • CSS • JavaScript • Python</span>
-          
-        </div>
-      </div></a>
-
-
-      <a href="https://github.com/avanya02/Diabetes-Prediction-Model-using-SVM"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="project-link">
-
-      <div class="project-card">
-        <img src="db.png" alt="Project 4" class="project-img">
-        <div class="project-content">
-          <h4>Diabetes Prediction Model</h4>
-          <p>predict the likelihood of an individual being diabetic using SVM model.</p>
-          <span class="tech">Jupyter Notebook</span>
-          
-        </div>
-      </div></a>
-
-    </div>
-  </div>
-</div>
-
-
-  <!-- CONTACT -->
-<div id="contact" class="section light">
-  <div class="container contact">
-
-    <h2>Let’s Connect</h2>
-
-    <!-- Buttons -->
-    <div class="contact-buttons">
-      <a href="mailto:avanyagupta8@gmail.com" class="btn primary">Email</a>
-      <a href="https://www.linkedin.com/in/avanya-gupta/" target="_blank" class="btn outline">LinkedIn</a>
-    </div>
-
-    <!-- Description -->
-    <h3 class="contact-text">
-      Open to collaborations, project discussions, and new opportunities.
-      Reach out if you’d like to build something together or simply start a conversation.
-    </h3>
-
-    <!-- Message Box -->
-    <textarea class="contact-input" id="message" placeholder="Write your message here..."></textarea>
-
-    <a href="#" class="btn primary"  id="last" onclick="sendEmail()" >Send Message</a>
-
-  </div>
-</div>
-<footer class="end"></footer>
-
-
-  </DIV>
-
-  </section>
-
-  
+  </footer>
 
   <script src="script.js"></script>
 </body>
 </html>
-
-
-
-
